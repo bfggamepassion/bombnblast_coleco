@@ -1,0 +1,3 @@
+build/*
+!build/bombnblast.dsk
+__pycache__/
